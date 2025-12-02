@@ -1,0 +1,17 @@
+<div style="border: 1px solid #ccc; margin: 10px; padding: 10px;">
+  <h3>Lista zadań</h3>
+  
+  <div>
+    <input type="text" [(ngModel)]="newItem" placeholder="Wpisz element...">
+    <button (click)="addItem()">Dodaj</button>
+  </div>
+
+  <ul>
+    <li *ngFor="let item of items; let i = index">
+      {{ item }} 
+      <a href="#" (click)="$event.preventDefault(); removeItem(i)" style="color: red; margin-left: 10px;">
+        [usuń]
+      </a>
+    </li>
+  </ul>
+</div>

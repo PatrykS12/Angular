@@ -1,0 +1,12 @@
+<div style="border: 1px solid #ccc; margin: 10px; padding: 10px;">
+    <h3>Losowanie (Max: {{ maxVal }})</h3>
+    <button (click)="generate()">Losuj liczbę</button>
+    
+    <div *ngIf="generatedValue !== null" style="margin-top: 10px;">
+      <strong>Wylosowano: {{ generatedValue }}</strong>
+      
+      <p [style.color]="isLowValue ? 'green' : 'red'">
+        {{ message }}
+      </p>
+    </div>
+  </div>
