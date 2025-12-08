@@ -1,17 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { Random } from './random/random';
-import { List } from './list/list';
+import { RouterOutlet, RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  standalone: true, 
-  imports: [RouterOutlet, Random, List],
-  templateUrl: './app.html', 
+  imports: [RouterOutlet, RouterLink],
+  templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angular-lab');
-
-  myContent: string = 'Nowy tekst';
+  protected readonly title = signal('person-app');
 }

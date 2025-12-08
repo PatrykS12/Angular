@@ -1,0 +1,17 @@
+<h2>Lista Osób</h2>
+<button routerLink="/add">Dodaj nową osobę +</button>
+
+<ul>
+  @for (p of people; track $index) {
+    <li style="margin-bottom: 10px; border: 1px solid #eee; padding: 10px;">
+      <strong>{{ p.firstName }} {{ p.familyName }}</strong> ({{ p.age }} lat)
+      <br>
+      
+      <a [routerLink]="['/details', $index]">Szczegóły</a> 
+      | 
+      <button (click)="delete($index)" style="color: red;">Usuń</button>
+    </li>
+  } @empty {
+    <p>Brak danych. Dodaj kogoś!</p>
+  }
+</ul>

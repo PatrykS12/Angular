@@ -1,0 +1,21 @@
+<h2>Szczegóły osoby</h2>
+
+@if (person) {
+  <div>
+    <p><strong>Imię:</strong> {{ person.firstName }}</p>
+    <p><strong>Nazwisko:</strong> {{ person.familyName }}</p>
+    <p><strong>Wiek:</strong> {{ person.age }}</p>
+    
+    <fieldset>
+      <legend>Adres Zamieszkania</legend>
+      <p>Miasto: {{ person.address.city }}</p>
+      <p>Ulica: {{ person.address.street }}</p>
+      <p>Kod pocztowy: {{ person.address.postCode }}</p>
+    </fieldset>
+  </div>
+} @else {
+  <p style="color: red">Nie znaleziono osoby o podanym ID.</p>
+}
+
+<br>
+<a routerLink="/">Powrót do listy</a>

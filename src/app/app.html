@@ -1,14 +1,11 @@
-<div style="text-align:center; margin-top: 20px;">
-  <h1>Angular</h1>
-  <h3>{{ myContent }}</h3>
+<div style="padding: 20px; font-family: sans-serif;">
+  <header style="margin-bottom: 20px; border-bottom: 1px solid #ccc;">
+    <h1>Menedżer Danych Osobowych</h1>
+    <nav>
+      <a routerLink="/" style="margin-right: 15px;">Lista Osób</a>
+      <a routerLink="/add">Dodaj Osobę</a>
+    </nav>
+  </header>
 
-  <hr>
-
-  <app-random [maxVal]="10"></app-random>
-  <app-random [maxVal]="50"></app-random>
-
-  <hr>
-
-  <app-list></app-list>
-
+  <router-outlet></router-outlet>
 </div>
